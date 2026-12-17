@@ -15,6 +15,10 @@ Eine Windows-Anwendung zur automatisierten Auftrags- und Fertigungsplanung auf B
 * Windows 10 oder Windows 11 (64-Bit)
 * Ein aktiver weclapp-Account mit API-Zugang (API-Token)
 * Microsoft Excel
+>[!CAUTION]
+>Das Installationsprogramm enthällt **keine** Zugangsdaten. Diese müssen **vor** der Installation beim Administrator angefragt werden.
+
+
 
 ## 🛠️ Installation (Windows)
 
