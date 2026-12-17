@@ -31,6 +31,8 @@ Eine Windows-Anwendung zur automatisierten Auftrags- und Fertigungsplanung auf B
 ## 🚀 Nutzung
 
 Starte **Fertigungsplan** oder **Auftragsplan** über das Startmenü oder die Desktop-Verknüpfung.
+Alternativ kann das Programm **`plan.pyw`** aus dem Installationsverzeichnis auch über die Konsole gestartet werden.
+mit **`python plan.pyw -h`** bzw. python **`plan.pyw --help`** werden die verfügbaren Optionen angezeigt.
 * Der Fertigungsplan erstellt eine Liste von Auftragspositionen bestimmter Kunden.
 * Der Auftragsplan erstellt die gleiche Liste, jedoch von allen Kunden. Alternativ kann hier
   nach Kunden gefiltert werden, und auch Preise, Summen, Einzelfertigungszeiten und die jeweilige
