@@ -1,13 +1,13 @@
 # weclapp-plan
 
-Eine Windows-Anwendung zur automatisierten Auftrags- und Fertigungsplanung auf Basis von Daten aus der weclapp ERP-API.
-[screenshot.bmp](https://github.com/user-attachments/files/36500655/screenshot.bmp)
+Eine Windows-Anwendung zur automatisierten Auftrags- und Fertigungsplanung auf Basis von Daten aus der weclapp ERP-API.<br><br>
+<img src="https://github.com/user-attachments/files/36500655/screenshot.bmp" alt="Screenshot" width="400">
 
 
 ## 📋 Funktionen
 
-* **Datenabruf:** Automatisierter Import von Kunden- und Fertigungsaufträgen über die weclapp REST-API.
-* **Aufbereitung der Daten in Excel.
+* **Datenabruf:** Automatisierter Import von Auftragspositionen über die weclapp REST-API.
+* Aufbereitung der Daten in Excel.
 * **Einfache Installation:** Fertiger Windows-Installer (Python und evtl. fehlende Module werden nachinstalliert).
 
 ## 💻 Systemvoraussetzungen
