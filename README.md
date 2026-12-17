@@ -22,10 +22,10 @@ Eine Windows-Anwendung zur automatisierten Auftrags- und Fertigungsplanung auf B
 
 ## ⚙️ Konfiguration
 
-* **Bei der Installation wird nach dem Tenant sowie nach dem API-Token gefragt. Diese Daten beim Administrator anfragen.
-* **Bei ersten Start des Programms werden diese Daten mit einem vom Benutzer einzugebenem Passwort verschlüsselt im
-* **Windows-Tresor abgelegt. Bei jedem Programmstart wird dann dieses  Passwort zur Entschlüsselung der Zugangsdaten
-* **benötigt.
+* Bei der Installation wird nach dem Tenant sowie nach dem API-Token gefragt. Diese Daten beim Administrator anfragen.
+* Bei ersten Start des Programms werden diese Daten mit einem vom Benutzer einzugebenem Passwort verschlüsselt im
+* Windows-Tresor abgelegt. Bei jedem Programmstart wird dann dieses  Passwort zur Entschlüsselung der Zugangsdaten
+* benötigt.
 
 ## 🚀 Nutzung
 
