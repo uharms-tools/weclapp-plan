@@ -19,17 +19,22 @@ Eine Windows-Anwendung zur automatisierten Auftrags- und Fertigungsplanung auf B
 1. Lade die neueste **`setup.exe`** aus dem Bereich **[Releases](../../releases)** herunter.
 2. Führe die `setup.exe` per Doppelklick aus und folge den Anweisungen des Installationsassistenten.
    *(Hinweis: Falls Windows SmartScreen eine Warnung anzeigt, klicke auf „Weitere Informationen“ und „Trotzdem ausführen“.)*
+   Es werden zwei Verknüpfungen auf dem Desktop abgelegt. a) Fertigungsplan, b) Auftragspositionen
 
 ## ⚙️ Konfiguration
 
 * Bei der Installation wird nach dem Tenant sowie nach dem API-Token gefragt. Diese Daten beim Administrator anfragen.
-* Bei ersten Start des Programms werden diese Daten mit einem vom Benutzer einzugebenem Passwort verschlüsselt im
-* Windows-Tresor abgelegt. Bei jedem Programmstart wird dann dieses  Passwort zur Entschlüsselung der Zugangsdaten
-* benötigt.
+  Bei ersten Start des Programms werden die Zugangsdaten mit einem vom Benutzer einzugebenem Passwort verschlüsselt 
+  und im Windows-Tresor abgelegt. Bei jedem Programmstart wird dann dieses  Passwort zur Entschlüsselung der Zugangsdaten
+  benötigt.
 
 ## 🚀 Nutzung
 
-Starte **weclapp-plan** über das Startmenü oder die Desktop-Verknüpfung.
+Starte **Fertigungsplan** oder **Auftragsplan** über das Startmenü oder die Desktop-Verknüpfung.
+* Der Fertigungsplan erstellt eine Liste von Auftragspositionen bestimmter Kunden.
+* Der Auftragsplan erstellt die gleiche Liste, jedoch von allen Kunden. Alternativ kann hier
+  nach Kunden gefiltert werden, und auch Preise, Summen, Einzelfertigungszeiten und die jeweilige
+  Gesamtzeit ein-/ausgeblendet werden.
 
 ---
 
