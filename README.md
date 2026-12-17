@@ -1,6 +1,8 @@
 # weclapp-plan
 
 Eine Windows-Anwendung zur automatisierten Auftrags- und Fertigungsplanung auf Basis von Daten aus der weclapp ERP-API.
+[screenshot.bmp](https://github.com/user-attachments/files/36500655/screenshot.bmp)
+
 
 ## 📋 Funktionen
 
