@@ -26,13 +26,14 @@ Eine Windows-Anwendung zur automatisierten Auftrags- und Fertigungsplanung auf B
 2. Führe die `setup.exe` per Doppelklick aus und folge den Anweisungen des Installationsassistenten.
    *(Hinweis: Falls Windows SmartScreen eine Warnung anzeigt, klicke auf „Weitere Informationen“ und „Trotzdem ausführen“.)*
    Es werden zwei Verknüpfungen auf dem Desktop abgelegt. a) Fertigungsplan, b) Auftragspositionen
+3. Beim ersten Start vom Fertigungsplan wird gefragt, ob fehlende Pythonmodule nachinstalliert werden dürfen.
+4. Danach werden die vom Setup angegeben Zugangsdaten gelesen und mit einem neuen Master-Passwort (+Salt und SHA256) gesichert im Windows-Tresor abgelegt. Auf dem Rechner befinden sich dann nirgends ungeschützte Zugangsdaten.
+5. Bei jedem Programstart wird dieses Master-Passwort zum auslesen der Zugangsdaten benötigt. 
 
 ## ⚙️ Konfiguration
 
 * Bei der Installation wird nach dem Tenant sowie nach dem API-Token gefragt. Diese Daten beim Administrator anfragen.
-  Bei ersten Start des Programms werden die Zugangsdaten mit einem vom Benutzer einzugebenem Passwort verschlüsselt 
-  und im Windows-Tresor abgelegt. Bei jedem Programmstart wird dann dieses  Passwort zur Entschlüsselung der Zugangsdaten
-  benötigt.
+* Auch wird nach einer Liste kon Kundennamen gefragt, die für den Fertigungsplan gegewählt werden sollen. Die Daten erhällt man zusammen mit den Zugangsdaten
 
 ## 🚀 Nutzung
 
